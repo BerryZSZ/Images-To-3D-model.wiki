@@ -3,6 +3,7 @@
 ## Step 1 
   >  Find the informations of each pixels' features by SIFT(Scale-invariant feature transform) algorithm.
      
+![](http://img.blog.csdn.net/20160828112739196)
 Link of the codes： [SIFT](https://github.com/BerryZSZ/sw-sift.git)
 
 Paper: D. G. Lowe, "Object recognition from local scale-invariant features," Proceedings of the Seventh IEEE International Conference on Computer Vision, Kerkyra, 1999, pp. 1150-1157 vol.2.
